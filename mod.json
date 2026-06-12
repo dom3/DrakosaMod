@@ -10,7 +10,7 @@
 	"name": "DrakosaMod",
 	"version": "v1.0.0",
 	"developer": "ninXout",
-	"description": "Prevents the game from registering a release for the player if player 1 or player 2 are still holding their jump button down.",
+	"description": "Player 1 and Player 2 buttons must be both released.",
 	"dependencies": {
 		"geode.node-ids": ">=v1.20.0"
 	},
